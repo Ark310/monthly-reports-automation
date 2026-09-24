@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Secrets / local config
+.env
+.env.*
+*.local.json
+
+# Output data (reports, captures, logs)
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.har
+*.log
+debug/
+output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# attempt 5 test scratch output and local settings
+.test_tmp/
+.seal_reports_*
