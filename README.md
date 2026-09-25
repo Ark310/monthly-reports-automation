@@ -12,6 +12,10 @@ An API-first attempt to pull monthly reports out of a reporting portal with plai
 > [**report-downloader**](https://github.com/Ark310/report-downloader), which drives the portal's UI
 > with Playwright instead of calling its API. This repo is kept for the engineering notes.
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 Every month the support team had to open a reporting portal, pick a report, set the date range for the
@@ -22,6 +26,19 @@ A later attempt (`attempt5_settings_gui/`) wrapped the same idea in a desktop to
 
 The portal ran Seal Report, an open-source .NET reporting server whose "SWI" (Seal Web Interface)
 endpoints (`SWILogin`, `SWExecuteReport`, `ActionRefreshReport`, `Result`, …) the scripts call.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+The first idea for month-end reports was to skip the browser and call the reporting portal's web API directly.
+
+## 📈 Impact
+
+- Proved why the API route failed (HTML returned instead of JSON, cookieless sessions), which led straight to the browser-automation design that shipped as Report Downloader.
+- Lessons carried forward: check that an API returns data early, and test against a known-good public instance.
+
+`25 tests` · `5 attempts`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -161,6 +178,12 @@ docs, licence and `.gitignore`.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+<!-- showcase:footer:end -->
 
 ## Author
 
